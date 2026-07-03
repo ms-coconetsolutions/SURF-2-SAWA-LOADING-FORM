@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="icon" type="image/png" href="https://i.ibb.co/CKSvk04J/image.png">
+  
+  <title>GALAXY MASTER</title>
+</head>
+<body>
+  <iframe 
+    src="https://script.google.com/macros/s/AKfycbxKTY85RtleDdX21AC5-Y1d7vAmW40U--g9WvRJRUOb3MIzBsKCqQWZ-0Zh3byoh2rE/exec"
+    width="100%"
+    height="100%"
+    allowfullscreen="true"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; border: none;">
+  </iframe>
+
+  <script>
+    window.onload = function() {
+      document.querySelector('iframe')
+        .requestFullscreen()
+        .catch((err) => {
+          console.error('Error attempting to enable full-screen mode:', err.message);
+        });
+    };
+  </script>
+</body>
+</html>
